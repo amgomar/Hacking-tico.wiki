@@ -7,6 +7,16 @@ Welcome to the Hacking-tico wiki!
 * Metodologías de Pruebas de Penetración
 * Construye tu propio laboratorio
 
+2 Planificación y alcance de una evaluación de un Pentesting
+* 2.1 Comparación y contraste de conceptos de gobernanza, riesgo y cumplimiento
+   * Descripción general
+   * Consideraciones de cumplimiento normativo
+   * Restricciones locales
+   * Conceptos legales
+   * Contratos
+   * Laboratorio: Requisitos de cumplimiento y restricciones locales
+* 2.2 Explicar la importancia del alcance y los requisitos organízanosles o del cliente
+* 2.3 Demostrar una mentalidad de hacking ético , profesionalidad e Integridad
 
 
 # 1 Introducción al Hacking Ético
@@ -99,4 +109,33 @@ SUGERENCIA Puede iniciar un laboratorio de aprendizaje básico con una sola máq
 
 [1.3 Lab - Investigate Kali Linux.odt](https://github.com/amgomar/Hacking-tico/files/13208155/1.3.Lab.-.Investigate.Kali.Linux.odt)
 
+***
+
+
+
+# 2 Planificación y alcance de una evaluación de un Pentesting
+
+Muchas cosas pueden salir mal si no analizamos y planificamos adecuadamente nuestro compromiso con las pruebas de penetración. En particular, debemos conocer las leyes locales y los conceptos legales relacionados con las pruebas de penetración.
+
+## 2.1 Comparación y contraste de conceptos de gobernanza, riesgo y cumplimiento
+
+```
+Indcice Comparación y contraste de conceptos de gobernanza, riesgo y * cumplimiento
+* Descripción general
+* Consideraciones de cumplimiento normativo
+* Restricciones locales
+* Conceptos legales
+* Contratos
+* Laboratorio: Requisitos de cumplimiento y restricciones locales
+```
+
+
+* Descripción general 
+
+Una de las fases más importantes (si no la más importante) de cualquier compromiso de prueba de penetración es la fase de planificación y preparación
+Durante esta fase, usted claramente define su alcance. Si no calcula el alcance correctamente, definitivamente tendrá problemas con su cliente (si trabaja como consultor) o con su jefe (si es parte de un equipo rojo corporativo), e incluso podría encontrar problemas legales.
+
+
+## Explicar la importancia del alcance y los requisitos organízanosles o del cliente
+## Demostrar una mentalidad de hacking ético , profesionalidad e Integridad
 
