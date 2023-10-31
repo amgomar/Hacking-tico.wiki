@@ -120,7 +120,7 @@ Muchas cosas pueden salir mal si no analizamos y planificamos adecuadamente nues
 ## 2.1 Comparación y contraste de conceptos de gobernanza, riesgo y cumplimiento
 
 ```
-Indcice Comparación y contraste de conceptos de gobernanza, riesgo y * cumplimiento
+Indicice Comparación y contraste de conceptos de gobernanza, riesgo y * cumplimiento
 * Descripción general
 * Consideraciones de cumplimiento normativo
 * Restricciones locales
@@ -131,10 +131,38 @@ Indcice Comparación y contraste de conceptos de gobernanza, riesgo y * cumplimi
 
 
 * Descripción general 
-
+```
 Una de las fases más importantes (si no la más importante) de cualquier compromiso de prueba de penetración es la fase de planificación y preparación
 Durante esta fase, usted claramente define su alcance. Si no calcula el alcance correctamente, definitivamente tendrá problemas con su cliente (si trabaja como consultor) o con su jefe (si es parte de un equipo rojo corporativo), e incluso podría encontrar problemas legales.
+```
 
+* Consideraciones de cumplimiento normativo
+```
+Conocer las distintas regulaciones normativas usted como Pentester se nos contrata para verificar y auditar la postura de seguridad de la organización y para asegurarse de que la organización cumpla con regulaciones específicas, como las siguientes. Seleccione cada regulación para más información.
+* PCI DSS -->  La regulación del Estándar de seguridad de datos de la industria de tarjetas de pago (PCI DSS) tiene como objetivo proteger el procesamiento de pagos con tarjeta de crédito y otros tipos de pagos digitales. Se puede acceder a las especificaciones, documentación y recursos de PCI DSS en https://www.pcisecuritystandards.org/ .
+* HIPAA --> La intención original de la regulación de la Ley de Responsabilidad y Portabilidad del Seguro Médico de 1996 (HIPAA) era simplificar y estandarizar los procesos administrativos de atención médica. https://www.cdc.gov/phlp/publications/topic/hipaa.html .
+* FedRAMP - El gobierno federal de EE. UU. utiliza el estándar del Programa Federal de Gestión de Autorizaciones y Riesgos (FedRAMP) para autorizar el uso de ofertas de servicios en la nube. Puede obtener información sobre FedRAMP en https://www.fedramp.gov/ .
+* GDPR  Reglamento General de Protección de Datos 
+incluye reglas estrictas sobre el procesamiento de datos y la privacidad. Uno de los principales objetivos del RGPD es fortalecer y unificar la protección de datos para las personas dentro de la Unión Europea (UE),
+https://gdpr-info.eu/ .
+```
+
+![image](https://github.com/amgomar/Hacking-tico/assets/108897474/2c727f9b-f687-40ff-81e2-a13cafdb33f7)
+
+
+* Restricciones locales
+```
+- Las leyes sobre pruebas de penetración varían de un país a otro
+-  Siempre debes tener documentación clara de tu cliente indicando que tienes permiso para realizar las pruebas. 
+-  algunas de estas limitaciones y consideraciones pueden tener un impacto directo en su contrato y declaración de trabajo (SOW).
+
+* Resumen de reglamentos
+
+
+
+
+* Conceptos legales
+* Contratos
 
 ## Explicar la importancia del alcance y los requisitos organízanosles o del cliente
 ## Demostrar una mentalidad de hacking ético , profesionalidad e Integridad
